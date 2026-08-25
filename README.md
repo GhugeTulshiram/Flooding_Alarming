@@ -94,3 +94,6 @@ ClimateOS can be further extended with:
 **Project Title:** AI-Based Climate Risk Monitoring and Citizen Alert Management System
 **Domain:** Climate Technology / Web Development
 **Platform:** Web Application
+<img width="1916" height="860" alt="image" src="https://github.com/user-attachments/assets/9884c851-812e-4dc7-8fc7-b392d20f2cc3" />
+
+
