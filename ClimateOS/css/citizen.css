@@ -1,0 +1,1035 @@
+/* =========================================================
+   CLIMATEOS CITIZEN PORTAL
+   PROFESSIONAL DASHBOARD UI
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #07131d;
+    color: #eaf4f6;
+    min-height: 100vh;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.citizen-nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            180deg,
+            #081a25 0%,
+            #06131d 100%
+        );
+
+    border-right: 1px solid #193441;
+
+    padding: 24px 17px;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.citizen-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 8px 30px;
+
+    border-bottom: 1px solid #18303b;
+}
+
+.citizen-logo-icon {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #123b4b,
+        #0d2835
+    );
+
+    border: 1px solid #1d5d6a;
+
+    border-radius: 13px;
+
+    font-size: 21px;
+
+    box-shadow:
+        0 0 20px rgba(38, 213, 204, 0.08);
+}
+
+.citizen-logo h2 {
+    font-size: 20px;
+    letter-spacing: -0.5px;
+}
+
+.citizen-logo h2 span {
+    color: #2edbd0;
+}
+
+.citizen-logo small {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #587783;
+
+    font-size: 7px;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* MENU */
+
+.c-nav-title {
+    color: #526d79;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    margin: 25px 10px 10px;
+}
+
+.c-nav-item {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 13px;
+
+    margin: 3px 0;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    color: #8299a5;
+
+    font-size: 12px;
+
+    transition: all 0.2s ease;
+}
+
+.c-nav-item:hover {
+    background: #0d2935;
+
+    color: #38ddd3;
+
+    transform: translateX(2px);
+}
+
+.c-nav-item.active {
+    background:
+        linear-gradient(
+            90deg,
+            #103844,
+            #0d2934
+        );
+
+    color: #39ddd3;
+
+    border: 1px solid #174752;
+
+    box-shadow:
+        inset 3px 0 0 #2bd6cf;
+}
+
+
+/* LOGOUT */
+
+.citizen-nav-bottom {
+    margin-top: auto;
+
+    border-top: 1px solid #18303b;
+
+    padding: 18px 8px 5px;
+}
+
+.citizen-nav-bottom a {
+    color: #d96571;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    transition: 0.2s;
+}
+
+.citizen-nav-bottom a:hover {
+    color: #ff7a84;
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+.citizen-main {
+    margin-left: 250px;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 75% 5%,
+            rgba(32, 116, 127, 0.08),
+            transparent 30%
+        );
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.citizen-topbar {
+    min-height: 92px;
+
+    padding: 22px 38px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: rgba(7, 20, 29, 0.95);
+
+    border-bottom: 1px solid #172f3a;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+}
+
+.citizen-topbar h1 {
+    font-size: 23px;
+
+    letter-spacing: -0.4px;
+}
+
+.citizen-topbar p {
+    color: #68818c;
+
+    font-size: 10px;
+
+    margin-top: 6px;
+}
+
+
+/* PROFILE */
+
+.citizen-profile {
+    text-align: right;
+
+    padding: 9px 14px;
+
+    background: #0b202b;
+
+    border: 1px solid #193844;
+
+    border-radius: 9px;
+}
+
+.citizen-profile strong {
+    display: block;
+
+    font-size: 11px;
+
+    color: #e6f2f4;
+}
+
+.citizen-profile small {
+    color: #5e7a87;
+
+    font-size: 9px;
+
+    display: block;
+
+    margin-top: 4px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.citizen-content {
+    padding: 30px 38px 10px;
+}
+
+
+/* =========================================================
+   STAT CARDS
+========================================================= */
+
+.citizen-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-bottom: 22px;
+}
+
+.c-stat {
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            #0c202b,
+            #091923
+        );
+
+    border: 1px solid #193641;
+
+    border-radius: 13px;
+
+    padding: 22px;
+
+    min-height: 112px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.c-stat:hover {
+    transform: translateY(-3px);
+
+    border-color: #24606b;
+}
+
+
+/* glowing circle */
+
+.c-stat::after {
+    content: "";
+
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    right: -35px;
+    bottom: -50px;
+
+    border-radius: 50%;
+
+    background: rgba(
+        42,
+        213,
+        205,
+        0.06
+    );
+}
+
+.c-stat span {
+    color: #66828e;
+
+    font-size: 9px;
+
+    letter-spacing: 0.8px;
+}
+
+.c-stat h3 {
+    margin-top: 13px;
+
+    font-size: 25px;
+
+    color: #edf8fa;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   COMMON CARD
+========================================================= */
+
+.citizen-card {
+    background:
+        linear-gradient(
+            145deg,
+            #0b1d27,
+            #081720
+        );
+
+    border: 1px solid #193440;
+
+    border-radius: 14px;
+
+    padding: 24px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(
+            0,
+            0,
+            0,
+            0.12
+        );
+}
+
+.citizen-card h2 {
+    font-size: 17px;
+
+    color: #e7f2f4;
+}
+
+.citizen-card > p {
+    color: #617c88;
+
+    font-size: 10px;
+
+    margin-top: 6px;
+
+    margin-bottom: 16px;
+}
+
+
+/* =========================================================
+   ALERTS
+========================================================= */
+
+.c-alert {
+    display: flex;
+
+    gap: 15px;
+
+    padding: 17px;
+
+    margin-top: 11px;
+
+    background: #091923;
+
+    border: 1px solid #193641;
+
+    border-radius: 11px;
+
+    text-decoration: none;
+
+    color: inherit;
+
+    transition: all 0.2s ease;
+}
+
+.c-alert:hover {
+    border-color: #2b777d;
+
+    background: #0c202b;
+
+    transform: translateX(3px);
+}
+
+.c-alert-icon {
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #351c25;
+
+    border: 1px solid #63313c;
+
+    color: #ff6877;
+
+    font-weight: bold;
+}
+
+.c-alert h3 {
+    font-size: 13px;
+
+    color: #edf7f8;
+
+    margin-bottom: 6px;
+}
+
+.c-alert p {
+    color: #6e8792;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+}
+
+.c-alert strong {
+    margin-left: 8px;
+
+    font-size: 9px;
+
+    padding: 4px 7px;
+
+    border-radius: 5px;
+
+    background: #271d20;
+}
+
+.high {
+    color: #ff6976;
+}
+
+.moderate {
+    color: #e4c15c;
+}
+
+.low {
+    color: #43d7a4;
+}
+
+
+/* =========================================================
+   AREA RISK
+========================================================= */
+
+.area-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 17px 4px;
+
+    border-bottom: 1px solid #172e39;
+
+    transition: 0.2s;
+}
+
+.area-row:hover {
+    background: rgba(
+        28,
+        91,
+        99,
+        0.06
+    );
+
+    padding-left: 9px;
+
+    padding-right: 9px;
+
+    border-radius: 7px;
+}
+
+.area-row:last-child {
+    border-bottom: none;
+}
+
+.area-name {
+    font-size: 12px;
+
+    color: #dcebed;
+
+    font-weight: 600;
+}
+
+.area-type {
+    display: block;
+
+    color: #607985;
+
+    font-size: 9px;
+
+    margin-top: 5px;
+}
+
+.risk-score {
+    min-width: 70px;
+
+    text-align: right;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+.risk-score.high {
+    color: #ff6977;
+}
+
+.risk-score.moderate {
+    color: #e5c158;
+}
+
+.risk-score.low {
+    color: #43d7a4;
+}
+
+
+/* =========================================================
+   QUICK ACTIONS
+========================================================= */
+
+.quick-actions {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin-top: 20px;
+}
+
+.quick-action {
+    min-height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 16px;
+
+    text-decoration: none;
+
+    color: #39d8cf;
+
+    background:
+        linear-gradient(
+            145deg,
+            #102a35,
+            #0c202b
+        );
+
+    border: 1px solid #1b414c;
+
+    border-radius: 11px;
+
+    font-size: 13px;
+
+    transition: all 0.2s ease;
+}
+
+.quick-action:hover {
+    border-color: #2bd5ce;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(
+            25,
+            207,
+            199,
+            0.08
+        );
+}
+
+.quick-action span {
+    color: #d7e7ea;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.citizen-footer {
+    margin: 5px 38px 0;
+
+    padding: 22px 0 28px;
+
+    border-top: 1px solid #172d38;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #4e6875;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   LOGIN / REGISTER
+========================================================= */
+
+.auth-container {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            rgba(
+                29,
+                116,
+                127,
+                0.13
+            ),
+            transparent 35%
+        ),
+        #07131d;
+}
+
+.auth-card {
+    width: 100%;
+
+    max-width: 455px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #0c202b,
+            #081720
+        );
+
+    border: 1px solid #1c3c48;
+
+    border-radius: 18px;
+
+    padding: 36px;
+
+    box-shadow:
+        0 30px 80px rgba(
+            0,
+            0,
+            0,
+            0.35
+        );
+}
+
+.brand {
+    text-align: center;
+
+    margin-bottom: 28px;
+}
+
+.brand-icon {
+    width: 58px;
+    height: 58px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #123b4b,
+            #0c2734
+        );
+
+    border: 1px solid #24606b;
+
+    font-size: 27px;
+}
+
+.brand h1 {
+    margin-top: 13px;
+
+    font-size: 26px;
+}
+
+.brand h1 span {
+    color: #2edbd0;
+}
+
+.brand p {
+    color: #5d7884;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    margin-top: 5px;
+}
+
+.auth-card h2 {
+    font-size: 20px;
+
+    margin-bottom: 7px;
+}
+
+.subtitle {
+    color: #6d8792;
+
+    font-size: 11px;
+
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+
+    color: #91a5ae;
+
+    font-size: 10px;
+
+    margin: 14px 0 7px;
+}
+
+form input,
+form select {
+    width: 100%;
+
+    background: #071720;
+
+    color: #e7f3f5;
+
+    border: 1px solid #1c3743;
+
+    border-radius: 8px;
+
+    padding: 12px;
+
+    outline: none;
+
+    font-size: 12px;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #2bd6cf;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(
+            43,
+            214,
+            207,
+            0.07
+        );
+}
+
+form button {
+    width: 100%;
+
+    margin-top: 23px;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #1dbbb7,
+            #2ed6b0
+        );
+
+    color: #062027;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+form button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(
+            46,
+            214,
+            176,
+            0.15
+        );
+}
+
+.message {
+    padding: 11px;
+
+    border-radius: 7px;
+
+    font-size: 11px;
+
+    margin-bottom: 15px;
+}
+
+.message.success {
+    background: #12382f;
+
+    color: #4be0ad;
+
+    border: 1px solid #1c5b4a;
+}
+
+.message.error {
+    background: #3b2027;
+
+    color: #ff6b78;
+
+    border: 1px solid #63303a;
+}
+
+.bottom-link {
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #667e89;
+
+    font-size: 11px;
+}
+
+.bottom-link a {
+    color: #38d9ce;
+
+    text-decoration: none;
+
+    margin-left: 5px;
+}
+
+
+/* =========================================================
+   REPORT FORM
+========================================================= */
+
+.report-form {
+    max-width: 700px;
+}
+
+.report-form textarea {
+    width: 100%;
+
+    min-height: 130px;
+
+    resize: vertical;
+
+    background: #071720;
+
+    color: #e8f0f7;
+
+    border: 1px solid #1c3743;
+
+    border-radius: 8px;
+
+    padding: 12px;
+
+    font-family: Arial;
+
+    outline: none;
+}
+
+.report-form textarea:focus {
+    border-color: #2bd6cf;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .citizen-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .citizen-nav {
+        width: 70px;
+
+        padding: 15px 8px;
+    }
+
+    .citizen-logo div:not(
+        .citizen-logo-icon
+    ) {
+        display: none;
+    }
+
+    .c-nav-title {
+        display: none;
+    }
+
+    .c-nav-item {
+        justify-content: center;
+
+        font-size: 0;
+    }
+
+    .citizen-main {
+        margin-left: 70px;
+    }
+
+    .citizen-content {
+        padding: 20px;
+    }
+
+    .citizen-topbar {
+        padding: 18px 20px;
+    }
+
+    .citizen-topbar h1 {
+        font-size: 18px;
+    }
+
+    .citizen-profile {
+        display: none;
+    }
+
+    .citizen-footer {
+        margin: 0 20px;
+    }
+
+}
